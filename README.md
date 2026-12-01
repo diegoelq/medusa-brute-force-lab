@@ -19,11 +19,11 @@ Projeto prático desenvolvido para o bootcamp **Santander Cibersegurança (DIO)*
 | Componente | Função | Configuração de Rede |
 | :--- | :--- | :--- |
 | **VirtualBox** | Hypervisor para virtualização das máquinas | Rede interna isolada (`Host-Only Adapter`) |
-| **Kali Linux** | Máquina atacante (enumeração e testes com Nmap e Medusa) | IP: `192.168.56.XXX` |
-| **Metasploitable 2** | Máquina alvo vulnerável (FTP, DVWA e SMB) | IP: `192.168.56.YYY` |
+| **Kali Linux** | Máquina atacante (enumeração e testes com Nmap e Medusa) | IP: `192.168.56.102` |
+| **Metasploitable 2** | Máquina alvo vulnerável (FTP, DVWA e SMB) | IP: `192.168.56.102` |
 
 ### Validação de Conectividade e Serviços
 Antes dos ataques, foi realizado um mapeamento de portas no alvo para confirmar os serviços ativos:
 
 ```bash
-nmap -sV -p 21,80,139,445 192.168.56.YYY
+nmap -sV -p 21,80,139,445 192.168.56.102
